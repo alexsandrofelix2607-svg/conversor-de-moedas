@@ -57,6 +57,7 @@ conversor-de-moedas/
 ├── style.css
 ├── scripts.js
 └── README.md
+
 ```
 ## 👨‍💻 *Autor*
 
@@ -69,3 +70,10 @@ conversor-de-moedas/
 1. *Clone o repositório*
 ```bash
 git clone https://github.com/alexsandrofelix2607-svg/conversor-de-moedas
+cd conversor-de-moedas
+
+` ` `
+
+3. Abra o arquivo index.html no navegador
+
+Ou acesse a demonstração online pelo link no topo do repositório.
