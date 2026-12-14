@@ -77,6 +77,6 @@ cd conversor-de-moedas
 
 
 
-3.**Abra o arquivo index.html no navegador**
+2. **Abra o arquivo index.html no navegador**
 
 Ou acesse a demonstração online pelo link no topo do repositório.
