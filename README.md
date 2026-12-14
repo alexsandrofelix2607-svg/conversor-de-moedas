@@ -70,9 +70,7 @@ conversor-de-moedas/
 1. **Clone o repositório**
 
 ```bash
-git clone https://github.com/alexandrofelix2607-svg/conversor-de-moedas
-cd conversor-de-moedas
-
+git clone https://github.com/alexsandrofelix2607-svg/conversor-de-moedas.git
 ```
 
 
