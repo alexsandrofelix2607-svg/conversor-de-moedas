@@ -67,13 +67,16 @@ conversor-de-moedas/
 
 ## ⚡ Como executar
 
-1. *Clone o repositório*
+1. **Clone o repositório**
+
 ```bash
-git clone https://github.com/alexsandrofelix2607-svg/conversor-de-moedas
+git clone https://github.com/alexandrofelix2607-svg/conversor-de-moedas
 cd conversor-de-moedas
 
-` ` `
+```
 
-3. Abra o arquivo index.html no navegador
+
+
+3.**Abra o arquivo index.html no navegador**
 
 Ou acesse a demonstração online pelo link no topo do repositório.
