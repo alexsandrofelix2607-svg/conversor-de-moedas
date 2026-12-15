@@ -78,3 +78,6 @@ git clone https://github.com/alexsandrofelix2607-svg/conversor-de-moedas.git
 2. **Abra o arquivo index.html no navegador**
 
 Ou acesse a demonstração online pelo link no topo do repositório.
+
+---
+Feito com ❤️ durante o DevClub
